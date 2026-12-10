@@ -1,0 +1,107 @@
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:218:17: warning: This simp argument is unused:
+  Finset.Icc_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hbdef, Finset.powerset_empty]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:354:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:355:4: warning: This simp argument is unused:
+  Finset.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_Icc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:387:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:404:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_insert, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:484:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:486:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:621:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_insert, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:637:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:639:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:643:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:686:4: error: No goals to be solved
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:690:30: error: unsolved goals
+k n : ℕ
+hk : 1 ≤ k
+hn : n ∈ movingSet k
+h2 : 1 < k
+he : Even n
+hm : 0 < k * k
+⊢ 2 ^ (k ^ 2 - 1) * 2 = 2 ^ (1 + (k ^ 2 - 1) - 1) * 2
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:693:22: error: Application type mismatch: The argument
+  hh
+has type
+  @Even ℕ instAddNat (2 ^ (k * k))
+but is expected to have type
+  @Even ?m.231 SubtractionCommMonoid.toSubtractionMonoid.toAddZeroClass.toAddZero.toAdd ?m.234
+in the application
+  Even.sub ?m.235 hh
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:715:43: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:753:8: warning: declaration uses `sorry`

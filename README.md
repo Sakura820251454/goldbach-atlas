@@ -1,6 +1,7 @@
 # goldbach-atlas — Goldbach 攻坚档案库
 
-> 本地只读归档 · 建立于 2026-12-10 · **无 git remote，禁止推送**
+> 本地研究归档 · 建立于 2026-12-10 · 本会话**未添加 remote、未 push**；
+> 当前工作区存在**外部配置**的 `origin`（由总控添加，推送由总控执行）。
 >
 > 性质：**研究档案（research archive），不是可提交的完成证明**。b12 主档案保留一条
 > 未证假设 `X_weak`，并明确标注若干未形式化的工程块与旧线 sorry。
@@ -31,17 +32,24 @@ goldbach-atlas/
 │   │   ├── fiberL2_num/       # 25 个文件；ammo/ 含 9 个社区 Lean 模块
 │   │   └── typ_prework/       # 10 个文件（typ_scan/typ_sweep + ROUTE_VERDICT + AMMO_GAP_CHECK）
 │   └── reports/               # 21 个文件（COORD/FINAL/VERDICT/INBOX/PROGRESS + 14 份火花报告）
-├── parked/                    # 碰壁题档案（只存档，不表示最终数学结论）
-│   ├── README.md              # 已确认 3 题 + 待用户确认候选
-│   ├── 2ad0eab4/              # AP Λ 高窗 POC（2 个文件）
-│   ├── w11b/                  # Route B W11b/c445 单侧 ψ 证书（12 个文件）
-│   └── tgt/                   # 阈值拼接工具 TGT 文档（1 个文件）
+├── parked/                    # 碰壁题/成功件/工作树档案（只存档，不表示最终数学结论）
+│   ├── README.md              # 9 项总表：题名/状态/卡点/素材/是否碰壁
+│   ├── 2ad0eab4/ (2)          # AP Λ 高窗 POC
+│   ├── w11b/ (12)             # Route B W11b/c445 单侧 ψ 证书
+│   ├── tgt/ (1)               # 阈值拼接工具 TGT 文档
+│   ├── 7aeb/ (9)              # BMOR q≡2 mod 4 高窗层
+│   ├── f6cbb/ (4)             # ψ 下侧 [1e14,1e19]
+│   ├── umou/ (3)              # Umou 形式化归约审计
+│   ├── poc_a/ (55)            # POC-A 首胜 A1（moving binary radix）
+│   ├── bmor/ (1)              # BMOR 族依赖指针（大件未收）
+│   └── worktrees/ (21)        # mertens/liouville/proofmesh/lean_work 关键小文件
 ├── tools/                     # goldbach_official.py（平台 CLI，1 个文件）
 └── vendor/                    # 17 个社区 Apache-2.0 模块 + NOTICE.md
 ```
 
-素材文件合计 **160 个**（不含本仓库新增的说明/忽略文件），约 **7.7 MB**。
-所有 Lean/数据/报告均从原路径**逐字节复制**（已用 `cmp`/sha256 核对，未改原件）。
+素材文件合计 **245 个**（不含 15 个说明/忽略文件；tracked 总数 260），
+工作树约 **13 MB**（另加 `.git` 对象）。所有 Lean/数据/报告均从原路径**逐字节复制**
+（已用 `cmp`/sha256 核对，未改原件）。
 
 ## b12 一句话状态
 
@@ -68,16 +76,28 @@ allplus 对弱横杆 `n^{1.8}/ln²` 的违例为 **72–246×**（n=1024…26214
 - **TGT 阈值拼接工具**：文档称 Lean 实现编译 exit 0，但 Umou 审计称上游查无
   `ThresholdGluing.lean`；本地无源码入库，**出处待核**。
 
-其余从 `research_local/` 扫到的候选（TASK_7aeb、TASK_f6cbb、Umou 审计等）列在
-[`parked/README.md`](parked/README.md) 的“待用户确认”表，未擅自归档。
+- **7aeb**：BMOR `q≡2 (mod 4)` 层 `[1e11,1e12]`、`4√n+log n`。高窗奇模行证书只到
+  `[8e9,1e10]`，9e11 宽 vs 2 MiB → **碰壁（高窗证书/体积）**。
+- **f6cbb**：ψ 下侧 `[1e14,1e19]`、`0.94√x`。#7999 公理未合入；Bonn 段界 Lean 化撞
+  2 MiB；`1e16–1e19` 数值裕度仅 0.012 → **碰壁（公理/载体）**。
+- **umou**：Umou 投影/RegB 形式化归约审计。宣称层缺 5/11 模块 2426 行；代码层
+  6 模块 3565 行真、0 sorry；b12 不对口，Umou 不等式未证 → **审计否证/不对口**。
+- **poc_a**：POC-A 首胜 A1 `bad=0`（k=4..12，`unk=0`）；Lean 仍有 2 条素性 sorry，
+  “空集”等价于 Goldbach 型开放问题 → **成功件（非碰壁），Lean 未闭合**。
+- **bmor**：BMOR 族低窗行证书依赖指针（~8 MB 大件未收）→ **非独立碰壁题**。
+- **worktrees**：mertens/liouville/proofmesh/lean_work 只收关键小文件；
+  `proofmesh/token` 等凭据文件一律未收 → **目录级归档（非单题）**。
+
+九类均已按用户确认“全加”归档；逐项状态/卡点/素材与排除理由见
+[`parked/README.md`](parked/README.md)。
 
 ## 未来续跑入口
 
 1. **先读** [`b12/README.md`](b12/README.md)：冻结题面、笔误勘误、X_weak 精确陈述、
    文件/sorry 台账、四块状态、验证命令。
 2. **续跑顺序**（摘要；细节见 b12/README 第 7 节）：
-   - 修本地冻结文件 `B12SecondaryVaughanBilateral.lean:36` 的一词笔误
-     （第二个 `trunc M` → `trunc mangoldt`，以平台与 Mixed:3894 为准）；
+   - 确认冻结文件 `B12SecondaryVaughanBilateral.lean:36` 为 `trunc mangoldt`
+     （归档已同步平台修正版；仅 2026-12-08 旧快照才需改一词）；
    - 冻结 `X_weak`，证明 `X_weak ⇒ B12FiberL2.fiberL2_offdiag_gap`；
    - 新建 `B12FiberBridge.lean`，把 fiberL2 链接到 `B12Bilateral.G`/`longLongPair`
      （当前无任何 import 桥）；
@@ -93,7 +113,9 @@ allplus 对弱横杆 `n^{1.8}/ln²` 的违例为 **72–246×**（n=1024…26214
   租约 token、认证 token 三类）全仓扫描，**0 命中**；另按 43 字符 token / Bearer
   模式精扫，命中的均为 Lean 标识符与 commit hash，不是凭据。`report_lease.json`、
   `renew_*.out`、`report_renew*.log` 等均未复制。
-- **无远端**：本仓库仅本地 `git init` + initial commit；未 `git remote add`，未 push。
+- **remote 状态**：本会话未执行 `git remote add`、未 push；当前工作区已有**外部配置**的
+  `origin`（`https://github.com/Sakura820251454/goldbach-atlas.git`），由总控用于后续推送。
+  若需严格无远端，请删除该 remote。
 - **许可**：我方 Lean 文件、报告、脚本、数据的许可**待定**（见 `NOTICE.md`）；
   社区模块按 Apache-2.0 归置并在 `vendor/NOTICE.md` 逐文件列出出处与 credits。
   引用/再分发前请先核对上游许可与文件头。

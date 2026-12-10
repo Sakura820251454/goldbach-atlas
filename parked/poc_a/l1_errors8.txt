@@ -1,0 +1,261 @@
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:104:68: error: unexpected token 'by'; expected ')', ',' or ':'
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:104:66: error: unsolved goals
+b : ℕ
+hb : 2 ≤ b
+n : ℕ
+ih : ∀ (J1 J2 : Finset ℕ), (∀ j ∈ J1, j ≤ n) → (∀ j ∈ J2, j ≤ n) → ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j → J1 = J2
+J1 J2 : Finset ℕ
+h1 : ∀ j ∈ J1, j ≤ n + 1
+h2 : ∀ j ∈ J2, j ≤ n + 1
+hsum : ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j
+hn1 : n + 1 ∈ J1
+hn2 : n + 1 ∈ J2
+h1' : ∀ j ∈ J1.erase (n + 1), j ≤ n
+h2' : ∀ j ∈ J2.erase (n + 1), j ≤ n
+⊢ n + 1 ∉ J1.erase (n + 1)
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:103:47: error: unsolved goals
+case cJ1
+b : ℕ
+hb : 2 ≤ b
+n : ℕ
+ih : ∀ (J1 J2 : Finset ℕ), (∀ j ∈ J1, j ≤ n) → (∀ j ∈ J2, j ≤ n) → ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j → J1 = J2
+J1 J2 : Finset ℕ
+h1 : ∀ j ∈ J1, j ≤ n + 1
+h2 : ∀ j ∈ J2, j ≤ n + 1
+hsum : ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j
+hn1 : n + 1 ∈ J1
+hn2 : n + 1 ∈ J2
+h1' : ∀ j ∈ J1.erase (n + 1), j ≤ n
+h2' : ∀ j ∈ J2.erase (n + 1), j ≤ n
+⊢ J1 = Finset.cons (n + 1) (J1.erase (n + 1)) ⋯
+
+b : ℕ
+hb : 2 ≤ b
+n : ℕ
+ih : ∀ (J1 J2 : Finset ℕ), (∀ j ∈ J1, j ≤ n) → (∀ j ∈ J2, j ≤ n) → ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j → J1 = J2
+J1 J2 : Finset ℕ
+h1 : ∀ j ∈ J1, j ≤ n + 1
+h2 : ∀ j ∈ J2, j ≤ n + 1
+hsum : ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j
+hn1 : n + 1 ∈ J1
+hn2 : n + 1 ∈ J2
+h1' : ∀ j ∈ J1.erase (n + 1), j ≤ n
+h2' : ∀ j ∈ J2.erase (n + 1), j ≤ n
+cJ1 : J1 = Finset.cons (n + 1) (J1.erase (n + 1)) ⋯
+⊢ ∑ j ∈ J1.erase (n + 1), b ^ j = ∑ j ∈ J2.erase (n + 1), b ^ j
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:92:6: error: unsolved goals
+case pos
+b : ℕ
+hb : 2 ≤ b
+n : ℕ
+ih : ∀ (J1 J2 : Finset ℕ), (∀ j ∈ J1, j ≤ n) → (∀ j ∈ J2, j ≤ n) → ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j → J1 = J2
+J1 J2 : Finset ℕ
+h1 : ∀ j ∈ J1, j ≤ n + 1
+h2 : ∀ j ∈ J2, j ≤ n + 1
+hsum : ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j
+hn1 : n + 1 ∈ J1
+hn2 : n + 1 ∈ J2
+h1' : ∀ j ∈ J1.erase (n + 1), j ≤ n
+h2' : ∀ j ∈ J2.erase (n + 1), j ≤ n
+hsum' : ∑ j ∈ J1.erase (n + 1), b ^ j = ∑ j ∈ J2.erase (n + 1), b ^ j
+⊢ J1 = J2
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:91:4: error: unsolved goals
+case neg
+b : ℕ
+hb : 2 ≤ b
+n : ℕ
+ih : ∀ (J1 J2 : Finset ℕ), (∀ j ∈ J1, j ≤ n) → (∀ j ∈ J2, j ≤ n) → ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j → J1 = J2
+J1 J2 : Finset ℕ
+h1 : ∀ j ∈ J1, j ≤ n + 1
+h2 : ∀ j ∈ J2, j ≤ n + 1
+hsum : ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j
+hn1 : n + 1 ∈ J1
+hn2 : n + 1 ∉ J2
+⊢ J1 = J2
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:87:14: error: unsolved goals
+case neg
+b : ℕ
+hb : 2 ≤ b
+n : ℕ
+ih : ∀ (J1 J2 : Finset ℕ), (∀ j ∈ J1, j ≤ n) → (∀ j ∈ J2, j ≤ n) → ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j → J1 = J2
+J1 J2 : Finset ℕ
+h1 : ∀ j ∈ J1, j ≤ n + 1
+h2 : ∀ j ∈ J2, j ≤ n + 1
+hsum : ∑ j ∈ J1, b ^ j = ∑ j ∈ J2, b ^ j
+hn1 : n + 1 ∉ J1
+⊢ J1 = J2
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:218:17: warning: This simp argument is unused:
+  Finset.Icc_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hbdef, Finset.powerset_empty]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:281:38: error(lean.unknownIdentifier): Unknown constant `Finset.mem_empty_iff_false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:281:10: error: `simp` made no progress
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:284:8: error: No goals to be solved
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:246:2: error: unsolved goals
+case right
+k : ℕ
+J : Finset ℕ
+hJ : J ⊆ Finset.Icc 1 (k - 1)
+b : ℕ := 2 ^ k
+hn : b ^ k + ∑ j ∈ J, b ^ j ∈ movingSet k
+hsub : J ⊆ Finset.range k
+hb : 2 ≤ b ∨ b = 1
+hsum : ∑ j ∈ J, b ^ j < b ^ k
+⊢ b ^ k + ∑ j ∈ J, b ^ j < b ^ k + b ^ k
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:305:39: error(lean.unknownIdentifier): Unknown identifier `hbdef`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:305:33: error: `simp` made no progress
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:327:31: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a ^ (?n + 1)
+in the target expression
+  b ^ k = b * b ^ (k - 1)
+
+k : ℕ
+hk : 2 ≤ k
+J : Finset ℕ
+hJ : J ⊆ Finset.Icc 1 (k - 1)
+b : ℕ := 2 ^ k
+hn : b ^ k + ∑ j ∈ J, b ^ j ∈ movingSet k
+⊢ b ^ k = b * b ^ (k - 1)
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:333:31: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a ^ (?n + 1)
+in the target expression
+  b ^ j = b * b ^ (j - 1)
+
+k : ℕ
+hk : 2 ≤ k
+J : Finset ℕ
+hJ : J ⊆ Finset.Icc 1 (k - 1)
+b : ℕ := 2 ^ k
+hn : b ^ k + ∑ j ∈ J, b ^ j ∈ movingSet k
+j : ℕ
+hj : j ∈ J
+hjI : 1 ≤ j ∧ j ≤ k - 1
+hjpos : 0 < j
+⊢ b ^ j = b * b ^ (j - 1)
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:349:25: error: Type mismatch
+  Nat.pow_le_pow_of_le h2k
+has type
+  ?m.162 ≤ ?m.163 → (2 ^ k) ^ ?m.162 ≤ (2 ^ k) ^ ?m.163
+but is expected to have type
+  2 ^ k ≤ (2 ^ k) ^ k
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:378:58: error: `simp` made no progress
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:385:31: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:386:31: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:359:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:360:4: warning: This simp argument is unused:
+  Finset.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_Icc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:441:31: error: `simp` made no progress
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:460:31: error: `simp` made no progress
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:485:4: error: `simp` made no progress
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:408:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_insert, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:534:21: error: Type mismatch
+  Or.inl rfl
+has type
+  ?m.350 = ?m.350 ∨ ?m.348
+but is expected to have type
+  1 ∈ {1, 2}
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:535:38: error: `simp` made no progress
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:552:21: error: Type mismatch
+  Or.inl rfl
+has type
+  ?m.518 = ?m.518 ∨ ?m.516
+but is expected to have type
+  1 ∈ {1, 3}
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:554:38: error: `simp` made no progress
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:564:32: error(lean.unknownIdentifier): Unknown identifier `hx`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:565:32: error(lean.unknownIdentifier): Unknown identifier `hx`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:582:21: error: Type mismatch
+  Or.inl rfl
+has type
+  ?m.792 = ?m.792 ∨ ?m.790
+but is expected to have type
+  2 ∈ {2, 3}
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:583:38: error: `simp` made no progress
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:592:32: error(lean.unknownIdentifier): Unknown identifier `hx`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:594:32: error(lean.unknownIdentifier): Unknown identifier `hx`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:603:32: error(lean.unknownIdentifier): Unknown identifier `hx`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:604:32: error(lean.unknownIdentifier): Unknown identifier `hx`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:636:4: error: `simp` made no progress
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:623:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_insert, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:673:36: error(lean.unknownIdentifier): Unknown constant `Finset.mem_empty_iff_false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:673:8: error: `simp` made no progress
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:676:6: error: Type mismatch: After simplification, term
+  heq
+ has type
+  2 = n
+but is expected to have type
+  n = 2
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:677:4: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:680:32: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 2
+where
+ a := ↑k
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:681:30: error: unsolved goals
+k n : ℕ
+hk : 1 ≤ k
+hn : n ∈ movingSet k
+h2 : 1 < k
+he : Even n
+hm : 0 < k * k
+⊢ 2 ^ (k * k - 1) * 2 = 2 ^ (k * k - 1 + 1 - 1) + 2 ^ (k * k - 1 + 1 - 1)
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:683:22: error: Application type mismatch: The argument
+  hh
+has type
+  @Even ℕ instAddNat (2 ^ (k * k))
+but is expected to have type
+  @Even ?m.215 SubtractionCommMonoid.toSubtractionMonoid.toAddZeroClass.toAddZero.toAdd ?m.218
+in the application
+  Even.sub ?m.219 hh
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:705:43: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:722:49: error: unsolved goals
+k n : ℕ
+hk : 2 ≤ k
+hn : n ∈ movingSet k
+t : ℕ
+ht : n = 2 ^ (k * k) + t
+hm : 0 < k * k
+⊢ 2 * 2 ^ (k * k - 1 + 1 - 1) = 2 ^ (k * k - 1) * 2
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:741:8: warning: declaration uses `sorry`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:796:2: error: not a positivity goal
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:795:8: warning: This simp argument is unused:
+  hempty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

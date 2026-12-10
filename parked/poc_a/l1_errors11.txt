@@ -1,0 +1,219 @@
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:218:17: warning: This simp argument is unused:
+  Finset.Icc_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hbdef, Finset.powerset_empty]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:282:10: error: No goals to be solved
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:298:48: error: unexpected token 'have'; expected '⟩'
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:298:30: error: unsolved goals
+J : Finset ℕ
+m : ℕ
+hk : 2 ≤ m + 1
+hJ : J ⊆ Finset.Icc 1 (m + 1 - 1)
+b : ℕ := 2 ^ (m + 1)
+hn : b ^ (m + 1) + ∑ j ∈ J, b ^ j ∈ movingSet (m + 1)
+⊢ 2 ^ m * 2 = 2 ^ m + 2 ^ m
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:289:14: error: unsolved goals
+k : ℕ
+hk : 2 ≤ k
+J : Finset ℕ
+hJ : J ⊆ Finset.Icc 1 (k - 1)
+b : ℕ := 2 ^ k
+hn : b ^ k + ∑ j ∈ J, b ^ j ∈ movingSet k
+hb : Even b
+⊢ Even (b ^ k + ∑ j ∈ J, b ^ j)
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:373:55: error(lean.unknownIdentifier): Unknown identifier `h1`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:380:31: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:381:31: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:383:35: error(lean.unknownIdentifier): Unknown identifier `h`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:383:35: error(lean.unknownIdentifier): Unknown identifier `h`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:354:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:355:4: warning: This simp argument is unused:
+  Finset.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_Icc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:483:93: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:485:93: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:487:93: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:403:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_insert, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:483:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton, Finset.mem_Icc] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:483:70: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:485:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton, Finset.mem_Icc] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:485:70: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:487:70: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:636:93: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:638:93: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:640:93: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:640:100: error: unsolved goals
+⊢ False
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:642:93: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:642:100: error: unsolved goals
+⊢ False
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:644:93: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:646:93: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:648:93: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:620:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_insert, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:636:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton, Finset.mem_Icc] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:636:70: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:638:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton, Finset.mem_Icc] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:638:70: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:640:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton, Finset.mem_Icc] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:640:70: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:642:70: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:644:70: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:646:70: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:648:70: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:669:24: error: unsolved goals
+k n : ℕ
+hk : 1 ≤ k
+hn : n ∈ movingSet k
+h1 : 1 = k
+⊢ n = 2
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:678:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  1
+in the target expression
+  (2 ^ k) ^ k = n
+
+case inl
+k n : ℕ
+hk : 1 ≤ k
+h1 : 1 = k
+h2n : n = 2
+hJ : ∅ ⊆ Finset.Icc 1 (k - 1)
+heq : (2 ^ k) ^ k = n
+⊢ Even (n - 2 ^ (k * k))
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:681:8: error(lean.unknownIdentifier): Unknown identifier `h1`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:710:43: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:748:8: warning: declaration uses `sorry`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:771:34: error: failed to prove positivity/nonnegativity/nonzeroness
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:801:34: error: failed to prove positivity/nonnegativity/nonzeroness

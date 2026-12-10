@@ -33,7 +33,7 @@ theorem Conjectures.Goldbach.B12SecondaryVaughanBilateral :
           trunc mangoldt (U n))
     let R := fun n : ℕ =>
       (show ArithmeticFunction ℝ from
-        (M - trunc M (U n)) * (mangoldt - trunc M (U n)) * zeta)
+        (M - trunc M (U n)) * (mangoldt - trunc mangoldt (U n)) * zeta)
     let F := fun n : ℕ => J n (coeff n (U n) (B₁ n) (R n)) (coeff n (B₁ n) (B₂ n) (R n))
     ∀ e : ℝ, 0 < e → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → Even n →
       ‖F n‖ ≤ e * (n : ℝ)) := by

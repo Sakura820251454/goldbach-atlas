@@ -9,7 +9,7 @@
 > 3. Lean 树中另有 **4 条旧强杆口径的显式 sorry**（`B12Gate2`、`B12MuCross`、
 >    `B12MuSum`、`B12HfibVaughan` 各 1 条），不要把它们与 `X_weak` 混为一谈。
 > 4. 本档案中的数字均为脚本/扫描输出（经验证据），不是形式化定理。
-> 5. 归档的冻结文件保留**本地笔误原样**；使用前必须按 §1.3 修一词（平台题面本身正确）。
+> 5. 归档已同步平台**修正版**（`trunc mangoldt`）；§1.3 保留历史笔误记录（旧快照才需改一词）。
 
 - 归档日期：2026-12-10
 - 原始工作树：`D:\AIproject\goldbach\goldbach-work\lean`（toolchain `leanprover/lean4:v4.36.0`）
@@ -81,9 +81,11 @@ F n = J_n( coeff n (U n) (B₁ n) (R n),
 任何 `o(n)` 界（包括 `n^(1−δ)`、`n/log n`、`n^(9/5)/log²` 等）都足以满足最终量词，
 但弱横杆下的充分链需要额外的 `X_weak`（见 §3）。
 
-### 1.3 本地文件笔误勘误（关键，必须先修）
+### 1.3 本地文件笔误勘误（历史记录；归档已同步修正版）
 
-归档副本 `b12/lean/B12SecondaryVaughanBilateral.lean:36` 的 `R` 定义为：
+**归档已同步平台修正版（`trunc mangoldt`）；历史笔误记录保留如下。**
+
+2026-12-08 的本地快照中，`b12/lean/B12SecondaryVaughanBilateral.lean:36` 的 `R` 定义曾为：
 
 ```lean
 (M - trunc M (U n)) * (mangoldt - trunc M (U n)) * zeta
@@ -102,8 +104,9 @@ F n = J_n( coeff n (U n) (B₁ n) (R n),
 - 若按字面笔误版，`n=2` 即破坏 `Λ = L + R` 的代数恒等式，12-08 的归约
   `F_bilat = G − F_mixed` 不适用；修正一词后完全吻合。
 
-> 归档纪律：本仓库**不改原件**，因此保留笔误原样。续跑时在 working tree 中改这一词，
-> 然后重新编译 `B12BilateralReduction` / `B12BilateralShortStep`。
+**2026-12-10 施工会话已按平台修正该文件并 `build exit 0`；本档案随后重新复制了修正版。
+当前 `b12/lean/B12SecondaryVaughanBilateral.lean:36` 为 `trunc mangoldt`。**
+下面保留历史笔误记录，仅用于说明旧快照与 12-08 归约的差异；续跑时无需再改此文件。
 
 ---
 
@@ -282,7 +285,7 @@ theorem fiberL2_offdiag_gap (n : ℕ) (hn : 1024 ≤ n) :
 | `B12BilateralGrh.lean` | 0 | GRH 条件归约（条件支线，不是无条件主链） |
 | `B12LongPerron.lean` | 0 | Perron 展开 + 零点和（条件支线） |
 | `B12LongLaAudit.lean` | 0 | L² 形状审计；结论“形状过、预算不过” |
-| `B12SecondaryVaughanBilateral.lean` | **1** | **冻结目标本身**，sorry 在 `:40`；另含 §1.3 笔误 |
+| `B12SecondaryVaughanBilateral.lean` | **1** | **冻结目标本身**，sorry 在 `:40`；当前归档为修正版（§1.3 保留历史笔误记录） |
 | `B12FiberL2Check.lean` | 0 | `#print axioms` 8 条 |
 | `B12FiberL2StructCheck.lean` | 0 | `#print axioms` 5 条 |
 | `B12Gate1Check.lean` | 0 | `#print axioms` 6 条 |
@@ -412,10 +415,12 @@ G = SL + FS − SS + LL
 
 ## 7. 续跑指南（墙破后从哪接）
 
-### 7.0 前置：修笔误
+### 7.0 前置：确认冻结题面为修正版
 
-在 working tree 的 `B12SecondaryVaughanBilateral.lean:36` 把第二个 `trunc M` 改为
-`trunc mangoldt`（§1.3），否则 `F_bilat = G − F_mixed` 与冻结题面字面不一致。
+归档文件 `b12/lean/B12SecondaryVaughanBilateral.lean:36` 已是平台修正版
+（`trunc mangoldt`，2026-12-10 `build exit 0`），续跑时**无需再改**。
+若你从 2026-12-08 的旧快照恢复，则先把第二个 `trunc M` 改为 `trunc mangoldt`（§1.3），
+否则 `F_bilat = G − F_mixed` 与冻结题面字面不一致。
 
 ### 7.1 第一条 sorry：`X_weak ⇒ fiberL2_offdiag_gap`
 
@@ -558,9 +563,9 @@ lake env lean Conjectures/Goldbach/B12ReflectBudgetCheck.lean
   `renew_report_loop.py`、任何 token/lease 配置文件；
 - 平台缓存/大转储：`verified-imports.json`、`gaps_new.json`、`ammo/tree_main.txt`、
   `__pycache__/`；
-- 与本档案目标无关的工作树：`bmor/`、`mertens/`、`liouville/`、`poc_a/`、
-  `proofmesh/`、`umou_audit_build/` 等（部分作为 parked 候选在 `parked/README.md`
-  中列出，待用户确认）。
+- 已按用户确认转入 `parked/` 的题库/工作树：`7aeb/`、`f6cbb/`、`umou/`、`poc_a/`、
+  `bmor/`、`worktrees/`（只收关键小文件；大证书、构建产物、token/lease 文件未收，
+  详见 `parked/README.md`）。
 
 ---
 

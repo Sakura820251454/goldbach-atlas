@@ -1,0 +1,93 @@
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:218:17: warning: This simp argument is unused:
+  Finset.Icc_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hbdef, Finset.powerset_empty]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:354:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:355:4: warning: This simp argument is unused:
+  Finset.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_Icc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:387:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:404:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_insert, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:484:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:486:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:621:63: warning: This simp argument is unused:
+  Finset.mem_Icc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [movingSet, Finset.mem_image, Finset.mem_powerset, Finset.mem_insert, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:637:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:639:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:643:29: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:670:24: error: unsolved goals
+k n : ℕ
+hk : 1 ≤ k
+hn : n ∈ movingSet k
+h1 : 1 = k
+⊢ n = 2
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:682:4: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:683:8: error(lean.unknownIdentifier): Unknown identifier `h2n`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:713:43: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean:751:8: warning: declaration uses `sorry`

@@ -1,0 +1,90 @@
+[
+  {
+    "k": 4,
+    "card": 8,
+    "bad": 0,
+    "unk": 0,
+    "ratio": 0.0,
+    "unk_frac": 0.0
+  },
+  {
+    "k": 5,
+    "card": 16,
+    "bad": 0,
+    "unk": 0,
+    "ratio": 0.0,
+    "unk_frac": 0.0
+  },
+  {
+    "k": 6,
+    "card": 32,
+    "bad": 0,
+    "unk": 0,
+    "ratio": 0.0,
+    "unk_frac": 0.0
+  },
+  {
+    "k": 7,
+    "card": 64,
+    "bad": 0,
+    "unk": 0,
+    "ratio": 0.0,
+    "unk_frac": 0.0
+  },
+  {
+    "k": 8,
+    "card": 128,
+    "bad": 0,
+    "unk": 0,
+    "ratio": 0.0,
+    "unk_frac": 0.0
+  },
+  {
+    "k": 9,
+    "card": 256,
+    "bad": 0,
+    "unk": 0,
+    "ratio": 0.0,
+    "unk_frac": 0.0
+  },
+  {
+    "k": 10,
+    "card": 512,
+    "bad": 0,
+    "unk": 0,
+    "ratio": 0.0,
+    "unk_frac": 0.0
+  },
+  {
+    "k": 11,
+    "card": 1024,
+    "bad": 0,
+    "unk": 0,
+    "ratio": 0.0,
+    "unk_frac": 0.0
+  },
+  {
+    "k": 12,
+    "card": 2048,
+    "bad": 0,
+    "unk": 0,
+    "ratio": 0.0,
+    "unk_frac": 0.0
+  },
+  {
+    "k": 13,
+    "card": 4096,
+    "bad": 0,
+    "unk": 14,
+    "ratio": 0.0,
+    "unk_frac": 0.00341796875
+  },
+  {
+    "k": 14,
+    "card": 8192,
+    "bad": 0,
+    "unk": 57,
+    "ratio": 0.0,
+    "unk_frac": 0.0069580078125
+  }
+]

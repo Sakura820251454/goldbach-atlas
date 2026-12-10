@@ -1,0 +1,35 @@
+{
+  "gap": {
+    "id": "L-goldbach-moving-binary-radix-sparse-digital-exceptions",
+    "module": "Conjectures.Goldbach.MovingBinaryRadixSparseDigitalExceptions",
+    "file": "lean/Conjectures/Goldbach/MovingBinaryRadixSparseDigitalExceptions.lean",
+    "statement": "by\n  classical\n  exact\n    let A : ℕ → Finset ℕ := fun k =>\n      let b := 2 ^ k\n      ((Finset.Icc 1 (k - 1)).powerset).image\n        (fun J => b ^ k + ∑ j ∈ J, b ^ j)\n    let bad : ℕ → Finset ℕ := fun k =>\n      (A k).filter (fun n => ¬ ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ p + q = n)\n    ∃ C δ : ℝ, 0 < C ∧ 0 < δ ∧ δ < 1 ∧ ∃ k₀ : ℕ, 2 ≤ k₀ ∧\n      ∀ k : ℕ, k₀ ≤ k →\n        ((bad k).card : ℝ) ≤\n          C * Real.rpow 2 ((1 - δ) * ((k - 1 : ℕ) : ℝ))",
+    "plain_statement": {
+      "zh": "L-goldbach-moving-binary-radix-sparse-digital-exceptions",
+      "en": "L-goldbach-moving-binary-radix-sparse-digital-exceptions"
+    },
+    "brief": {
+      "zh": "",
+      "en": ""
+    },
+    "source": "",
+    "program": "",
+    "track": "liouville-dilation",
+    "parallel": true,
+    "assumptions": [],
+    "depends_on": [],
+    "imports": [],
+    "role": "lemma",
+    "dynamic": true,
+    "depth": 0,
+    "reductions": false,
+    "reductions_live": 0,
+    "cuts": [],
+    "readiness": "ready",
+    "blocking_count": 0,
+    "near_assembly_score": 0,
+    "cut_reason": "cuts_closed",
+    "takes_cuts": false
+  },
+  "template": "import Mathlib\n\ntheorem Conjectures.Goldbach.MovingBinaryRadixSparseDigitalExceptions : (by\n  classical\n  exact\n    let A : ℕ → Finset ℕ := fun k =>\n      let b := 2 ^ k\n      ((Finset.Icc 1 (k - 1)).powerset).image\n        (fun J => b ^ k + ∑ j ∈ J, b ^ j)\n    let bad : ℕ → Finset ℕ := fun k =>\n      (A k).filter (fun n => ¬ ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ p + q = n)\n    ∃ C δ : ℝ, 0 < C ∧ 0 < δ ∧ δ < 1 ∧ ∃ k₀ : ℕ, 2 ≤ k₀ ∧\n      ∀ k : ℕ, k₀ ≤ k →\n        ((bad k).card : ℝ) ≤\n          C * Real.rpow 2 ((1 - δ) * ((k - 1 : ℕ) : ℝ))) := by\n  sorry\n"
+}

@@ -1,0 +1,30 @@
+n=       6 M=1 R=        5 fiberL2=        9 Ediag=        3 Eoff=       6 pair=      2 nc=       4 ratioT=0.3469 ratioR=1.8000 maxS=3 coll_ok=True L_id ok
+n=      30 M=1 R=       29 fiberL2=       49 Ediag=       23 Eoff=      26 pair=     22 nc=       4 ratioT=0.1360 ratioR=1.6897 maxS=7 coll_ok=True L_id ok
+n=      64 M=1 R=       63 fiberL2=      324 Ediag=       22 Eoff=     302 pair=     22 nc=     280 ratioT=0.2884 ratioR=5.1429 maxS=18 coll_ok=True L_id ok
+n=     100 M=1 R=       99 fiberL2=      121 Ediag=       43 Eoff=      78 pair=     42 nc=      36 ratioT=0.0566 ratioR=1.2222 maxS=11 coll_ok=True L_id ok
+n=     210 M=1 R=      209 fiberL2=       81 Ediag=      139 Eoff=     -58 pair=    138 nc=    -196 ratioT=0.0134 ratioR=0.3876 maxS=9 coll_ok=True L_id ok
+n=     216 M=1 R=      215 fiberL2=      441 Ediag=       81 Eoff=     360 pair=     80 nc=     280 ratioT=0.0704 ratioR=2.0512 maxS=21 coll_ok=True L_id ok
+n=     512 M=1 R=      511 fiberL2=      625 Ediag=      245 Eoff=     380 pair=    244 nc=     136 ratioT=0.0313 ratioR=1.2231 maxS=25 coll_ok=True L_id ok
+n=    1000 M=1 R=      999 fiberL2=     1936 Ediag=      440 Eoff=    1496 pair=    440 nc=    1056 ratioT=0.0405 ratioR=1.9379 maxS=44 coll_ok=True L_id ok
+n=    1024 M=2 R=     1024 fiberL2=      535 Ediag=      501 Eoff=      34 pair=    254 nc=    -220 ratioT=0.0109 ratioR=0.5225 maxS=14 coll_ok=True L_id ok
+n=    2048 M=2 R=     2048 fiberL2=      985 Ediag=      977 Eoff=       8 pair=    500 nc=    -492 ratioT=0.0083 ratioR=0.4810 maxS=28 coll_ok=True L_id ok
+n=    2310 M=2 R=     2309 fiberL2=      423 Ediag=     1157 Eoff=    -734 pair=    382 nc=   -1116 ratioT=0.0031 ratioR=0.1832 maxS=18 coll_ok=True L_id ok
+n=    4096 M=2 R=     4096 fiberL2=     1133 Ediag=     1959 Eoff=    -826 pair=    958 nc=   -1784 ratioT=0.0040 ratioR=0.2766 maxS=22 coll_ok=True L_id ok
+n=    8192 M=2 R=     8192 fiberL2=     2007 Ediag=     3969 Eoff=   -1962 pair=   1990 nc=   -3952 ratioT=0.0030 ratioR=0.2450 maxS=29 coll_ok=True L_id ok
+n=   10000 M=2 R=    10000 fiberL2=     4386 Ediag=     4410 Eoff=     -24 pair=   2260 nc=   -2284 ratioT=0.0052 ratioR=0.4386 maxS=44 coll_ok=True L_id ok
+n=   12345 M=2 R=     6172 fiberL2=      648 Ediag=     3072 Eoff=   -2424 pair=      0 nc=   -2424 ratioT=0.0006 ratioR=0.1050 maxS=18 coll_ok=True L_id ok
+n=   16384 M=2 R=    16384 fiberL2=    72877 Ediag=     7831 Eoff=   65046 pair=   3954 nc=   61092 ratioT=0.0472 ratioR=4.4481 maxS=262 coll_ok=True L_id ok
+n=   30030 M=2 R=    30029 fiberL2=    37027 Ediag=    14807 Eoff=   22220 pair=   4908 nc=   17312 ratioT=0.0116 ratioR=1.2330 maxS=135 coll_ok=True L_id ok
+n=   32768 M=2 R=    32768 fiberL2=    22659 Ediag=    15871 Eoff=    6788 pair=   7752 nc=    -964 ratioT=0.0064 ratioR=0.6915 maxS=144 coll_ok=True L_id ok
+n=   65431 M=3 R=    29080 fiberL2=  4733794 Ediag=    21550 Eoff= 4712244 pair=      0 nc= 4712244 ratioT=0.5884 ratioR=162.7852 maxS=1351 coll_ok=True L_id ok
+n=   65536 M=3 R=    40051 fiberL2=  1009978 Ediag=    17678 Eoff=  992300 pair=   5420 nc=  986880 ratioT=0.1253 ratioR=25.2173 maxS=519 coll_ok=True L_id ok
+n=  100000 M=3 R=    61111 fiberL2=  3414486 Ediag=    24684 Eoff= 3389802 pair=   7526 nc= 3382276 ratioT=0.2576 ratioR=55.8735 maxS=965 coll_ok=True L_id ok
+n=  131072 M=3 R=    80099 fiberL2=  6911086 Ediag=    36028 Eoff= 6875058 pair=  10542 nc= 6864516 ratioT=0.3797 ratioR=86.2818 maxS=1506 coll_ok=True L_id ok
+n=  262144 M=3 R=   160199 fiberL2= 17813208 Ediag=    66196 Eoff=17747012 pair=  16540 nc=17730472 ratioT=0.4365 ratioR=111.1943 maxS=2326 coll_ok=True L_id ok
+Traceback (most recent call last):
+  File "D:\AIproject\goldbach\research_local\b12\fiberL2_num\core_enum.py", line 486, in <module>
+  File "D:\AIproject\goldbach\research_local\b12\fiberL2_num\core_enum.py", line 469, in main
+    f"pair={r['E_off_pair']:>7} nc={r['E_off_nc']:>8} "
+  File "D:\AIproject\goldbach\research_local\b12\fiberL2_num\core_enum.py", line 416, in fiber_stats
+    logn = math.log(n + 2)
+numpy.core._exceptions._ArrayMemoryError: Unable to allocate 402. MiB for an array with shape (512, 102870) and data type int64

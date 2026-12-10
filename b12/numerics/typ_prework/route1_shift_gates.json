@@ -1,0 +1,104 @@
+[
+ {
+  "n": 4096,
+  "budget": 283415.9824018667,
+  "true": {
+   "maxabs": 110,
+   "sumsq": 1104863.0,
+   "sumabs": 34461.0
+  },
+  "allplus": {
+   "maxabs": 2046,
+   "sumsq": 3571804159.0,
+   "sumabs": 3141633.0
+  },
+  "lam": {
+   "maxabs": 180,
+   "sumsq": 5296383.0,
+   "sumabs": 106323.0
+  },
+  "typeI": {
+   "maxabs": 1723,
+   "sumsq": 314987871.0,
+   "sumabs": 800213.0
+  },
+  "selberg": {
+   "maxabs": 608,
+   "sumsq": 279203036.0,
+   "sumabs": 879176.0
+  },
+  "pstar": {
+   "maxabs": 49,
+   "sumsq": 206937.0,
+   "sumabs": 11047.0
+  }
+ },
+ {
+  "n": 16384,
+  "budget": 1542900.281404279,
+  "true": {
+   "maxabs": 272,
+   "sumsq": 20130419.0,
+   "sumabs": 287801.0
+  },
+  "allplus": {
+   "maxabs": 8190,
+   "sumsq": 228947501055.0,
+   "sumabs": 50315265.0
+  },
+  "lam": {
+   "maxabs": 370,
+   "sumsq": 85355775.0,
+   "sumabs": 845805.0
+  },
+  "typeI": {
+   "maxabs": 7543,
+   "sumsq": 20305803175.0,
+   "sumabs": 12827237.0
+  },
+  "selberg": {
+   "maxabs": 2198,
+   "sumsq": 14874092232.0,
+   "sumabs": 12698040.0
+  },
+  "pstar": {
+   "maxabs": 180,
+   "sumsq": 5676197.0,
+   "sumabs": 113801.0
+  }
+ },
+ {
+  "n": 65536,
+  "budget": 8060708.353160374,
+  "true": {
+   "maxabs": 365,
+   "sumsq": 49664086.0,
+   "sumabs": 705126.0
+  },
+  "allplus": {
+   "maxabs": 10922,
+   "sumsq": 949110935509.0,
+   "sumabs": 165690987.0
+  },
+  "lam": {
+   "maxabs": 469,
+   "sumsq": 227567765.0,
+   "sumabs": 2193365.0
+  },
+  "typeI": {
+   "maxabs": 10179,
+   "sumsq": 35472488117.0,
+   "sumabs": 16532847.0
+  },
+  "selberg": {
+   "maxabs": 2766,
+   "sumsq": 59389832778.0,
+   "sumabs": 41534394.0
+  },
+  "pstar": {
+   "maxabs": 280,
+   "sumsq": 23781937.0,
+   "sumabs": 378489.0
+  }
+ }
+]

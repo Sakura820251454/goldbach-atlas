@@ -1,0 +1,7 @@
+import Conjectures.Goldbach.B12FiberL2Struct
+
+#print axioms B12FiberL2Struct.uvFiber_eqn
+#print axioms B12FiberL2Struct.collision_involution
+#print axioms B12FiberL2Struct.uvFiber_index_injective_of_not_dvd
+#print axioms B12FiberL2Struct.involution_index_eq
+#print axioms B12FiberL2Struct.liouville_layer4

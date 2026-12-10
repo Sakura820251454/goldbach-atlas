@@ -1,0 +1,13 @@
+import Conjectures.Goldbach.B12ReflectBudget
+
+#print axioms B12ReflectBudget.fiberL2Off_eq_reflect_add_nc
+#print axioms B12ReflectBudget.reflectPart_nonneg
+#print axioms B12ReflectBudget.fiber_index_mul_le_two
+#print axioms B12ReflectBudget.uvFiber_ext
+#print axioms B12ReflectBudget.partner_unique
+#print axioms B12ReflectBudget.reflectPart_le_card
+#print axioms B12ReflectBudget.reflectPart_le_cardBound
+#print axioms B12ReflectBudget.nreflect_budget_closed
+#print axioms B12ReflectBudget.reflectPart_le_cardBound_unax
+#print axioms B12ReflectBudget.fiber_reflect_eq
+#print axioms B12ReflectBudget.reflectPart_eq_NreflectContrib

@@ -1,0 +1,222 @@
+[
+  {
+    "n": 1024,
+    "M": 2,
+    "hmax": 512,
+    "n_fibers_nonzero": 4,
+    "total_sum": 13,
+    "abs_total": 13,
+    "thr_fiber": 11.31370849898476,
+    "worst_fiber_abs": 14,
+    "worst_fiber": [
+      2,
+      2,
+      -14,
+      511
+    ],
+    "hfib_violated": true,
+    "thr_total": 45.25483399593906,
+    "total_violated": false,
+    "n_idx_cached": 509
+  },
+  {
+    "n": 2048,
+    "M": 2,
+    "hmax": 1024,
+    "n_fibers_nonzero": 4,
+    "total_sum": 9,
+    "abs_total": 9,
+    "thr_fiber": 14.420007401773281,
+    "worst_fiber_abs": 28,
+    "worst_fiber": [
+      2,
+      2,
+      28,
+      1023
+    ],
+    "hfib_violated": true,
+    "thr_total": 66.25695512584818,
+    "total_violated": false,
+    "n_idx_cached": 1024
+  },
+  {
+    "n": 4096,
+    "M": 2,
+    "hmax": 2048,
+    "n_fibers_nonzero": 4,
+    "total_sum": 57,
+    "abs_total": 57,
+    "thr_fiber": 18.379173679952558,
+    "worst_fiber_abs": 22,
+    "worst_fiber": [
+      2,
+      2,
+      22,
+      2047
+    ],
+    "hfib_violated": true,
+    "thr_total": 97.00586025666551,
+    "total_violated": false,
+    "n_idx_cached": 2048
+  },
+  {
+    "n": 8192,
+    "M": 2,
+    "hmax": 4096,
+    "n_fibers_nonzero": 4,
+    "total_sum": 75,
+    "abs_total": 75,
+    "thr_fiber": 23.425371135130003,
+    "worst_fiber_abs": 29,
+    "worst_fiber": [
+      1,
+      2,
+      29,
+      2048
+    ],
+    "hfib_violated": true,
+    "thr_total": 142.02489242468423,
+    "total_violated": false,
+    "n_idx_cached": 4091
+  },
+  {
+    "n": 12000,
+    "M": 2,
+    "hmax": 6000,
+    "n_fibers_nonzero": 4,
+    "total_sum": -97,
+    "abs_total": 97,
+    "thr_fiber": 26.774010915918435,
+    "worst_fiber_abs": 92,
+    "worst_fiber": [
+      2,
+      2,
+      -92,
+      5999
+    ],
+    "hfib_violated": true,
+    "thr_total": 175.20628669547906,
+    "total_violated": false,
+    "n_idx_cached": 5997
+  },
+  {
+    "n": 16384,
+    "M": 2,
+    "hmax": 8192,
+    "n_fibers_nonzero": 4,
+    "total_sum": 171,
+    "abs_total": 171,
+    "thr_fiber": 29.85705572917783,
+    "worst_fiber_abs": 262,
+    "worst_fiber": [
+      2,
+      2,
+      262,
+      8191
+    ],
+    "hfib_violated": true,
+    "thr_total": 207.9366134671964,
+    "total_violated": false,
+    "n_idx_cached": 8191
+  },
+  {
+    "n": 20000,
+    "M": 2,
+    "hmax": 10000,
+    "n_fibers_nonzero": 4,
+    "total_sum": -157,
+    "abs_total": 157,
+    "thr_fiber": 32.01551545899593,
+    "worst_fiber_abs": 104,
+    "worst_fiber": [
+      2,
+      2,
+      -104,
+      9999
+    ],
+    "hfib_violated": true,
+    "thr_total": 232.04194526839143,
+    "total_violated": false,
+    "n_idx_cached": 10000
+  },
+  {
+    "n": 32768,
+    "M": 2,
+    "hmax": 16384,
+    "n_fibers_nonzero": 4,
+    "total_sum": -81,
+    "abs_total": 81,
+    "thr_fiber": 38.054627680087066,
+    "worst_fiber_abs": 144,
+    "worst_fiber": [
+      2,
+      2,
+      -144,
+      16383
+    ],
+    "hfib_violated": true,
+    "thr_total": 304.43702144069675,
+    "total_violated": false,
+    "n_idx_cached": 16381
+  },
+  {
+    "n": 50000,
+    "M": 2,
+    "hmax": 25000,
+    "n_fibers_nonzero": 4,
+    "total_sum": -143,
+    "abs_total": 143,
+    "thr_fiber": 44.12040613345333,
+    "worst_fiber_abs": 164,
+    "worst_fiber": [
+      2,
+      2,
+      -164,
+      24999
+    ],
+    "hfib_violated": true,
+    "thr_total": 384.09044412331593,
+    "total_violated": false,
+    "n_idx_cached": 25000
+  },
+  {
+    "n": 65536,
+    "M": 3,
+    "hmax": 21845,
+    "n_fibers_nonzero": 5,
+    "total_sum": -154,
+    "abs_total": 154,
+    "thr_fiber": 48.50293012833273,
+    "worst_fiber_abs": 66,
+    "worst_fiber": [
+      2,
+      3,
+      -66,
+      7282
+    ],
+    "hfib_violated": true,
+    "thr_total": 445.7218884076158,
+    "total_violated": false,
+    "n_idx_cached": 20025
+  },
+  {
+    "n": 100000,
+    "M": 3,
+    "hmax": 33333,
+    "n_fibers_nonzero": 5,
+    "total_sum": -120,
+    "abs_total": 120,
+    "thr_fiber": 56.234132519034894,
+    "worst_fiber_abs": 30,
+    "worst_fiber": [
+      2,
+      2,
+      -30,
+      16667
+    ],
+    "hfib_violated": false,
+    "thr_total": 562.3413251903494,
+    "total_violated": false,
+    "n_idx_cached": 30554
+  }
+]

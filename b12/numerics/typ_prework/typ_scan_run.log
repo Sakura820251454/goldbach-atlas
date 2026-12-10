@@ -1,0 +1,73 @@
+=== n=1024 M=2 Imax=262145 B_lit=1 W=5 c=1.129 budget=4.923e+04 ===
+  LIT3   typ=0.0000 ntfrac(med/max)=1.000/1.000 f_req=0.3543 N2/bud=7.967 pair/bud=7.946 Snt2/bud=0.0109 St2/bud=0.0000 |Snt|_tot=41 L1=True L2t=False L2a=True pair=False typL2=True
+  LIT1   typ=0.1016 ntfrac(med/max)=0.899/1.000 f_req=0.3543 N2/bud=6.044 pair/bud=7.733 Snt2/bud=0.0277 St2/bud=0.0066 |Snt|_tot=58 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL1  typ=0.9922 ntfrac(med/max)=0.008/0.008 f_req=0.3543 N2/bud=0.000 pair/bud=0.124 Snt2/bud=0.0000 St2/bud=0.0109 |Snt|_tot=0 L1=True L2t=True L2a=True pair=True typL2=True
+  FULL2  typ=0.3516 ntfrac(med/max)=0.649/0.672 f_req=0.3543 N2/bud=3.282 pair/bud=6.926 Snt2/bud=0.2276 St2/bud=0.1412 |Snt|_tot=178 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL3  typ=0.0195 ntfrac(med/max)=0.981/1.000 f_req=0.3543 N2/bud=7.580 pair/bud=7.939 Snt2/bud=0.0069 St2/bud=0.0040 |Snt|_tot=26 L1=True L2t=False L2a=True pair=False typL2=True
+  GATE LIT1: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=Y] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=Y] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL1: true[C1=YC2=YC3=Y] allplus[C1=YC2=YC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=YC3=n] selberg[C1=YC2=YC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL3: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=Y] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=Y] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+=== n=4096 M=2 Imax=4194305 B_lit=1 W=5 c=1.142 budget=2.834e+05 ===
+  LIT3   typ=0.0000 ntfrac(med/max)=1.000/1.000 f_req=0.2123 N2/bud=22.184 pair/bud=22.170 Snt2/bud=0.0040 St2/bud=0.0000 |Snt|_tot=59 L1=True L2t=False L2a=True pair=False typL2=True
+  LIT1   typ=0.2148 ntfrac(med/max)=0.785/1.000 f_req=0.2123 N2/bud=12.213 pair/bud=19.447 Snt2/bud=0.0034 St2/bud=0.0056 |Snt|_tot=54 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL1  typ=0.9980 ntfrac(med/max)=0.002/0.002 f_req=0.2123 N2/bud=0.000 pair/bud=0.087 Snt2/bud=0.0000 St2/bud=0.0040 |Snt|_tot=0 L1=True L2t=True L2a=True pair=True typL2=True
+  FULL2  typ=0.5884 ntfrac(med/max)=0.412/0.504 f_req=0.2123 N2/bud=3.388 pair/bud=13.511 Snt2/bud=0.0515 St2/bud=0.0536 |Snt|_tot=206 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL3  typ=0.0740 ntfrac(med/max)=1.000/1.000 f_req=0.2123 N2/bud=18.131 pair/bud=21.847 Snt2/bud=0.0227 St2/bud=0.0103 |Snt|_tot=113 L1=True L2t=False L2a=True pair=False typL2=True
+  GATE LIT1: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=Y] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL1: true[C1=YC2=YC3=Y] allplus[C1=YC2=YC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=YC3=n] selberg[C1=YC2=YC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL3: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=Y] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=Y] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+=== n=16384 M=2 Imax=67108865 B_lit=1 W=5 c=1.153 budget=1.543e+06 ===
+  LIT3   typ=0.0000 ntfrac(med/max)=1.000/1.000 f_req=0.1238 N2/bud=65.232 pair/bud=65.222 Snt2/bud=0.0472 St2/bud=0.0000 |Snt|_tot=355 L1=True L2t=False L2a=True pair=False typL2=True
+  LIT1   typ=0.2429 ntfrac(med/max)=0.714/0.800 f_req=0.1238 N2/bud=38.921 pair/bud=61.709 Snt2/bud=0.0309 St2/bud=0.0021 |Snt|_tot=260 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL1  typ=0.9995 ntfrac(med/max)=0.000/0.000 f_req=0.1238 N2/bud=0.000 pair/bud=0.064 Snt2/bud=0.0000 St2/bud=0.0472 |Snt|_tot=0 L1=True L2t=True L2a=True pair=True typL2=True
+  FULL2  typ=0.6436 ntfrac(med/max)=0.356/0.398 f_req=0.1238 N2/bud=7.753 pair/bud=36.924 Snt2/bud=0.3745 St2/bud=0.6548 |Snt|_tot=1288 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL3  typ=0.1006 ntfrac(med/max)=0.899/0.902 f_req=0.1238 N2/bud=52.654 pair/bud=64.549 Snt2/bud=0.0995 St2/bud=0.0137 |Snt|_tot=606 L1=True L2t=False L2a=True pair=False typL2=True
+  GATE LIT1: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=Y] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL1: true[C1=YC2=YC3=Y] allplus[C1=YC2=YC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=YC3=n] selberg[C1=YC2=YC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL3: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=Y] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=Y] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+=== n=65536 M=3 Imax=318136019 B_lit=1 W=6 c=1.162 budget=8.061e+06 ===
+  LIT3   typ=0.0000 ntfrac(med/max)=1.000/1.000 f_req=0.1560 N2/bud=41.116 pair/bud=41.111 Snt2/bud=0.0015 St2/bud=0.0000 |Snt|_tot=214 L1=True L2t=False L2a=True pair=False typL2=True
+  LIT1   typ=0.2104 ntfrac(med/max)=0.800/1.000 f_req=0.1560 N2/bud=26.925 pair/bud=38.103 Snt2/bud=0.0007 St2/bud=0.0008 |Snt|_tot=120 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL1  typ=1.0000 ntfrac(med/max)=0.000/0.000 f_req=0.1560 N2/bud=0.000 pair/bud=0.005 Snt2/bud=0.0000 St2/bud=0.0015 |Snt|_tot=0 L1=True L2t=True L2a=True pair=True typL2=True
+  FULL2  typ=0.6959 ntfrac(med/max)=0.365/0.382 f_req=0.1560 N2/bud=4.318 pair/bud=21.283 Snt2/bud=0.3462 St2/bud=0.3380 |Snt|_tot=2814 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL3  typ=0.1363 ntfrac(med/max)=0.883/0.976 f_req=0.1560 N2/bud=31.220 pair/bud=39.994 Snt2/bud=0.0467 St2/bud=0.0485 |Snt|_tot=1152 L1=True L2t=False L2a=True pair=False typL2=True
+  GATE LIT1: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=Y] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL1: true[C1=YC2=YC3=Y] allplus[C1=YC2=YC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=YC3=n] selberg[C1=YC2=YC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL3: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=Y] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+=== n=100000 M=3 Imax=740714816 B_lit=1 W=6 c=1.165 budget=1.325e+07 ===
+  LIT3   typ=0.0000 ntfrac(med/max)=1.000/1.000 f_req=0.1311 N2/bud=58.213 pair/bud=58.209 Snt2/bud=0.0002 St2/bud=0.0000 |Snt|_tot=120 L1=True L2t=False L2a=True pair=False typL2=True
+  LIT1   typ=0.4624 ntfrac(med/max)=0.600/0.600 f_req=0.1311 N2/bud=17.670 pair/bud=45.792 Snt2/bud=0.0011 St2/bud=0.0009 |Snt|_tot=248 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL1  typ=1.0000 ntfrac(med/max)=0.000/0.000 f_req=0.1311 N2/bud=0.000 pair/bud=0.000 Snt2/bud=0.0000 St2/bud=0.0002 |Snt|_tot=0 L1=True L2t=True L2a=True pair=True typL2=True
+  FULL2  typ=0.8394 ntfrac(med/max)=0.144/0.215 f_req=0.1311 N2/bud=1.700 pair/bud=17.753 Snt2/bud=0.1434 St2/bud=0.1369 |Snt|_tot=2274 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL3  typ=0.3156 ntfrac(med/max)=0.684/0.717 f_req=0.1311 N2/bud=27.616 pair/bud=52.523 Snt2/bud=0.1785 St2/bud=0.1858 |Snt|_tot=2682 L1=True L2t=False L2a=True pair=False typL2=True
+  GATE LIT1: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL1: true[C1=YC2=YC3=Y] allplus[C1=YC2=YC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=YC3=n] selberg[C1=YC2=YC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL3: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+=== n=262144 M=3 Imax=5090263648 B_lit=1 W=6 c=1.171 budget=4.081e+07 ===
+  LIT3   typ=0.0000 ntfrac(med/max)=1.000/1.000 f_req=0.0877 N2/bud=129.939 pair/bud=129.935 Snt2/bud=0.0037 St2/bud=0.0000 |Snt|_tot=648 L1=True L2t=False L2a=True pair=False typL2=True
+  LIT1   typ=0.2935 ntfrac(med/max)=0.714/0.800 f_req=0.0877 N2/bud=63.101 pair/bud=116.286 Snt2/bud=0.0066 St2/bud=0.0009 |Snt|_tot=1044 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL1  typ=1.0000 ntfrac(med/max)=0.000/0.000 f_req=0.0877 N2/bud=0.000 pair/bud=0.004 Snt2/bud=0.0000 St2/bud=0.0037 |Snt|_tot=0 L1=True L2t=True L2a=True pair=True typL2=True
+  FULL2  typ=0.7608 ntfrac(med/max)=0.212/0.308 f_req=0.0877 N2/bud=7.388 pair/bud=53.031 Snt2/bud=0.2603 St2/bud=0.2072 |Snt|_tot=6636 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL3  typ=0.2421 ntfrac(med/max)=0.737/0.854 f_req=0.0877 N2/bud=73.150 pair/bud=120.707 Snt2/bud=0.1994 St2/bud=0.2562 |Snt|_tot=5552 L1=True L2t=False L2a=True pair=False typL2=True
+  GATE LIT1: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL1: true[C1=YC2=YC3=Y] allplus[C1=YC2=YC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=YC3=n] selberg[C1=YC2=YC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL3: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+=== n=500000 M=3 Imax=18518370371 B_lit=1 W=6 c=1.175 budget=8.610e+07 ===
+  LIT3   typ=0.0000 ntfrac(med/max)=1.000/1.000 f_req=0.0668 N2/bud=224.047 pair/bud=224.043 Snt2/bud=0.0015 St2/bud=0.0000 |Snt|_tot=742 L1=True L2t=False L2a=True pair=False typL2=True
+  LIT1   typ=0.4000 ntfrac(med/max)=0.600/0.600 f_req=0.0668 N2/bud=80.659 pair/bud=188.199 Snt2/bud=0.0012 St2/bud=0.0004 |Snt|_tot=708 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL1  typ=1.0000 ntfrac(med/max)=0.000/0.000 f_req=0.0668 N2/bud=0.000 pair/bud=0.000 Snt2/bud=0.0000 St2/bud=0.0015 |Snt|_tot=0 L1=True L2t=True L2a=True pair=True typL2=True
+  FULL2  typ=0.8164 ntfrac(med/max)=0.196/0.197 f_req=0.0668 N2/bud=7.330 pair/bud=73.076 Snt2/bud=0.1513 St2/bud=0.1355 |Snt|_tot=7412 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL3  typ=0.3448 ntfrac(med/max)=0.672/0.683 f_req=0.0668 N2/bud=94.427 pair/bud=195.917 Snt2/bud=0.3820 St2/bud=0.4079 |Snt|_tot=11312 L1=True L2t=False L2a=True pair=False typL2=True
+  GATE LIT1: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL1: true[C1=YC2=YC3=Y] allplus[C1=YC2=YC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=YC3=n] selberg[C1=YC2=YC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL3: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+=== n=1000000 M=3 Imax=74073814816 B_lit=1 W=6 c=1.178 budget=1.909e+08 ===
+  LIT3   typ=0.0000 ntfrac(med/max)=1.000/1.000 f_req=0.0497 N2/bud=404.260 pair/bud=404.257 Snt2/bud=0.0012 St2/bud=0.0000 |Snt|_tot=1010 L1=True L2t=False L2a=True pair=False typL2=True
+  LIT1   typ=0.5091 ntfrac(med/max)=0.429/0.600 f_req=0.0497 N2/bud=97.062 pair/bud=293.799 Snt2/bud=0.0003 St2/bud=0.0003 |Snt|_tot=562 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL1  typ=1.0000 ntfrac(med/max)=0.000/0.000 f_req=0.0497 N2/bud=0.000 pair/bud=0.000 Snt2/bud=0.0000 St2/bud=0.0012 |Snt|_tot=0 L1=True L2t=True L2a=True pair=True typL2=True
+  FULL2  typ=0.8606 ntfrac(med/max)=0.126/0.194 f_req=0.0497 N2/bud=8.356 pair/bud=103.084 Snt2/bud=0.1098 St2/bud=0.1107 |Snt|_tot=8840 L1=True L2t=False L2a=True pair=False typL2=True
+  FULL3  typ=0.4392 ntfrac(med/max)=0.530/0.663 f_req=0.0497 N2/bud=127.779 pair/bud=322.635 Snt2/bud=0.3418 St2/bud=0.3407 |Snt|_tot=15640 L1=True L2t=False L2a=True pair=False typL2=True
+  GATE LIT1: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=n] selberg[C1=YC2=nC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL1: true[C1=YC2=YC3=Y] allplus[C1=YC2=YC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=YC3=n] selberg[C1=YC2=YC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+  GATE FULL3: true[C1=YC2=YC3=Y] allplus[C1=YC2=nC3=n] lam[C1=YC2=YC3=Y] typeI[C1=YC2=nC3=Y] selberg[C1=YC2=nC3=n] nurotgh[C1=YC2=YC3=Y] pstar[C1=YC2=YC3=Y] 
+saved D:\AIproject\goldbach\goldbach-work\research_local\b12\typ_prework\typ_scan_results.json

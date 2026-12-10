@@ -1,0 +1,36 @@
+scan n=1024 M=2 ...
+  nz=4 worst=14 thr=11.31 total=13 thrT=45.25 **HFIB_VIOLATED**
+scan n=2048 M=2 ...
+  nz=4 worst=28 thr=14.42 total=9 thrT=66.26 **HFIB_VIOLATED**
+scan n=4096 M=2 ...
+  nz=4 worst=22 thr=18.38 total=57 thrT=97.01 **HFIB_VIOLATED**
+scan n=8192 M=2 ...
+  nz=4 worst=29 thr=23.43 total=75 thrT=142.02 **HFIB_VIOLATED**
+scan n=12000 M=2 ...
+  nz=4 worst=92 thr=26.77 total=97 thrT=175.21 **HFIB_VIOLATED**
+scan n=16384 M=2 ...
+  nz=4 worst=262 thr=29.86 total=171 thrT=207.94 **HFIB_VIOLATED**
+scan n=20000 M=2 ...
+  nz=4 worst=104 thr=32.02 total=157 thrT=232.04 **HFIB_VIOLATED**
+scan n=32768 M=2 ...
+  nz=4 worst=144 thr=38.05 total=81 thrT=304.44 **HFIB_VIOLATED**
+scan n=50000 M=2 ...
+  nz=4 worst=164 thr=44.12 total=143 thrT=384.09 **HFIB_VIOLATED**
+scan n=65536 M=3 ...
+  nz=5 worst=66 thr=48.50 total=154 thrT=445.72 **HFIB_VIOLATED**
+scan n=100000 M=3 ...
+  nz=5 worst=30 thr=56.23 total=120 thrT=562.34
+
+=== SUMMARY ===
+scanned=11
+hfib_violations=10 total_violations=0
+  HFIB n=1024 worst=(2, 2, -14, 511) |S|=14 > 11.31
+  HFIB n=2048 worst=(2, 2, 28, 1023) |S|=28 > 14.42
+  HFIB n=4096 worst=(2, 2, 22, 2047) |S|=22 > 18.38
+  HFIB n=8192 worst=(1, 2, 29, 2048) |S|=29 > 23.43
+  HFIB n=12000 worst=(2, 2, -92, 5999) |S|=92 > 26.77
+  HFIB n=16384 worst=(2, 2, 262, 8191) |S|=262 > 29.86
+  HFIB n=20000 worst=(2, 2, -104, 9999) |S|=104 > 32.02
+  HFIB n=32768 worst=(2, 2, -144, 16383) |S|=144 > 38.05
+  HFIB n=50000 worst=(2, 2, -164, 24999) |S|=164 > 44.12
+  HFIB n=65536 worst=(2, 3, -66, 7282) |S|=66 > 48.50

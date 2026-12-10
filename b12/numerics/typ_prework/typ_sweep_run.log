@@ -1,0 +1,27 @@
+=== n=262144 Imax=5090263648 f_req=0.0877 budget=4.081e+07 ===
+  cs=0.25 t=1 W=8 typ=1.0000 nt(med/max)=0.000/0.000 N2b=0.000 pairb=0.004 Snt2b=0.0000 St2b=0.0037 L2t=Y pair=Y
+  cs=0.25 t=2 W=8 typ=0.8823 nt(med/max)=0.104/0.198 N2b=2.717 pairb=29.920 Snt2b=0.3013 St2b=0.2478 L2t=n pair=n
+  cs=0.25 t=3 W=8 typ=0.4926 nt(med/max)=0.456/0.671 N2b=38.746 pairb=97.819 Snt2b=0.3648 St2b=0.4233 L2t=n pair=n
+  cs=0.5  t=1 W=7 typ=1.0000 nt(med/max)=0.000/0.000 N2b=0.000 pairb=0.004 Snt2b=0.0000 St2b=0.0037 L2t=Y pair=Y
+  cs=0.5  t=2 W=7 typ=0.8823 nt(med/max)=0.104/0.198 N2b=2.717 pairb=29.920 Snt2b=0.3013 St2b=0.2478 L2t=n pair=n
+  cs=0.5  t=3 W=7 typ=0.4926 nt(med/max)=0.456/0.671 N2b=38.746 pairb=97.819 Snt2b=0.3648 St2b=0.4233 L2t=n pair=n
+  cs=1.0  t=1 W=6 typ=1.0000 nt(med/max)=0.000/0.000 N2b=0.000 pairb=0.004 Snt2b=0.0000 St2b=0.0037 L2t=Y pair=Y
+  cs=1.0  t=2 W=6 typ=0.7608 nt(med/max)=0.212/0.308 N2b=7.388 pairb=53.031 Snt2b=0.2603 St2b=0.2072 L2t=n pair=n
+  cs=1.0  t=3 W=6 typ=0.2421 nt(med/max)=0.737/0.854 N2b=73.150 pairb=120.707 Snt2b=0.1994 St2b=0.2562 L2t=n pair=n
+  cs=2.0  t=1 W=5 typ=1.0000 nt(med/max)=0.000/0.000 N2b=0.000 pairb=0.004 Snt2b=0.0000 St2b=0.0037 L2t=Y pair=Y
+  cs=2.0  t=2 W=5 typ=0.6513 nt(med/max)=0.341/0.395 N2b=15.868 pairb=74.492 Snt2b=0.0936 St2b=0.0649 L2t=n pair=n
+  cs=2.0  t=3 W=5 typ=0.0696 nt(med/max)=0.913/0.963 N2b=111.976 pairb=129.186 Snt2b=0.0310 St2b=0.0551 L2t=n pair=n
+=== n=1000000 Imax=74073814816 f_req=0.0497 budget=1.909e+08 ===
+  cs=0.25 t=1 W=8 typ=1.0000 nt(med/max)=0.000/0.000 N2b=0.000 pairb=0.000 Snt2b=0.0000 St2b=0.0012 L2t=Y pair=Y
+  cs=0.25 t=2 W=8 typ=0.9281 nt(med/max)=0.047/0.129 N2b=3.588 pairb=59.764 Snt2b=0.1342 St2b=0.1380 L2t=n pair=n
+  cs=0.25 t=3 W=8 typ=0.6397 nt(med/max)=0.277/0.530 N2b=67.460 pairb=240.329 Snt2b=0.5145 St2b=0.5052 L2t=n pair=n
+  cs=0.5  t=1 W=7 typ=1.0000 nt(med/max)=0.000/0.000 N2b=0.000 pairb=0.000 Snt2b=0.0000 St2b=0.0012 L2t=Y pair=Y
+  cs=0.5  t=2 W=7 typ=0.9281 nt(med/max)=0.047/0.129 N2b=3.588 pairb=59.764 Snt2b=0.1342 St2b=0.1380 L2t=n pair=n
+  cs=0.5  t=3 W=7 typ=0.6397 nt(med/max)=0.277/0.530 N2b=67.460 pairb=240.329 Snt2b=0.5145 St2b=0.5052 L2t=n pair=n
+  cs=1.0  t=1 W=6 typ=1.0000 nt(med/max)=0.000/0.000 N2b=0.000 pairb=0.000 Snt2b=0.0000 St2b=0.0012 L2t=Y pair=Y
+  cs=1.0  t=2 W=6 typ=0.8606 nt(med/max)=0.126/0.194 N2b=8.356 pairb=103.084 Snt2b=0.1098 St2b=0.1107 L2t=n pair=n
+  cs=1.0  t=3 W=6 typ=0.4392 nt(med/max)=0.530/0.663 N2b=127.779 pairb=322.635 Snt2b=0.3418 St2b=0.3407 L2t=n pair=n
+  cs=2.0  t=1 W=5 typ=1.0000 nt(med/max)=0.000/0.000 N2b=0.000 pairb=0.003 Snt2b=0.0000 St2b=0.0012 L2t=Y pair=Y
+  cs=2.0  t=2 W=5 typ=0.7143 nt(med/max)=0.301/0.330 N2b=34.116 pairb=198.389 Snt2b=0.0028 St2b=0.0024 L2t=n pair=n
+  cs=2.0  t=3 W=5 typ=0.1305 nt(med/max)=0.856/0.900 N2b=304.683 pairb=396.999 Snt2b=0.0036 St2b=0.0072 L2t=n pair=n
+saved D:\AIproject\goldbach\goldbach-work\research_local\b12\typ_prework\typ_sweep_results.json

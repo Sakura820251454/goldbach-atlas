@@ -1,0 +1,20 @@
+n=1024 M=2 hmax=512 sieve=262158 ...
+  fibers_nz=4 worst_fiber=14 thr=11.3 total=13 thr_t=45.3 **HFIB_VIOLATED**
+n=2048 M=2 hmax=1024 sieve=1048590 ...
+  fibers_nz=4 worst_fiber=28 thr=14.4 total=9 thr_t=66.3 **HFIB_VIOLATED**
+n=4096 M=2 hmax=2048 sieve=4194318 ...
+  fibers_nz=4 worst_fiber=22 thr=18.4 total=57 thr_t=97.0 **HFIB_VIOLATED**
+n=8192 M=2 hmax=4096 sieve=16777230 ...
+  fibers_nz=4 worst_fiber=29 thr=23.4 total=75 thr_t=142.0 **HFIB_VIOLATED**
+n=16384 skip need=67108878
+n=32768 skip need=268435470
+n=65536 skip need=477204044
+n=131072 skip need=1908816119
+
+=== SUMMARY ===
+scanned=4 hfib_violations=4
+HFIB_BOUND APPEARS FALSE (counterexamples found):
+  n=1024 fiber=(2, 2, -14, 511) |S|=14 > thr=11.3
+  n=2048 fiber=(2, 2, 28, 1023) |S|=28 > thr=14.4
+  n=4096 fiber=(2, 2, 22, 2047) |S|=22 > thr=18.4
+  n=8192 fiber=(1, 2, 29, 2048) |S|=29 > thr=23.4

@@ -576,3 +576,23 @@ lake env lean Conjectures/Goldbach/B12ReflectBudgetCheck.lean
 - `b12/numerics/fiberL2_num/ammo/` 的 9 个模块是研究弹药（其中仅
   `SelbergSharpLargeSieve.lean` 文件头明确 Apache-2.0），再分发前请逐文件核对上游；
 - 引用本档案时请保留“研究档案 / 含未证假设 `X_weak` / 数值为经验证据”的限定语。
+
+---
+
+## 10. 更新（2026-12-11）：三短块全部关闭（0-sorry）与 LL 线判死
+
+**工程成果（均 0-sorry、标准三公理 [propext, Classical.choice, Quot.sound]、主树独立复验 RC=0）：**
+
+- `b12/lean/B12ShortShortBudget.lean`（SS 块，234 行）：`shortShortPair_o` **无条件 o(n)**；KPI 纤维权引理 W=T²·logBudget。
+- `b12/lean/B12ShortLongBudget.lean`（SL/FS 块，213 行）：`shortLeftFull_o` / `fullShortRight_o` **无条件 o(n)**；h2/h3 接入签名与 `G_o_of_fourBlocks` 逐字一致。
+- `b12/lean/B12ArcTools.lean`（弧工具库，407 行 19 定理）：弧宽换元（折叠 + 显式 Jacobian δ=H/(qn) + 目标相位分解）与字符消失判据（本原 χ 尖锐二分 `arcCharProj q χ h = 0 ↔ ¬h.Coprime q`）——后者为**自建修正版**（某外部线索的字面版对本原 χ 为假命题，模 6 反例 τ=i√3）。
+- 全案接线式：`G_o_of_GRH hGRH shortShortPair_o shortLeftFull_o fullShortRight_o hLong`——**hLong（LL）为唯一剩余假设**。
+
+**LL 线终审：判死**（详见 `reports/LL_VERDICT_20261211.md`），三重独立证据：
+1. **积窗无内生**：题面唯一形式约束 P≤n²/16（匹配部分），长积窗 [bigStep²,n] 是外加假设，层 C（小 gcd、大积）覆盖缺口数值确认（`numerics/spark_numeric/exp10_gcd_strata`：|C|/n≈0.10–0.20 不可忽略）；
+2. **Wright II 不可直套**：Trilinear Kloosterman fractions II（arXiv:2608.27732）对象不同（三变量 Kloosterman vs 固定目标波积）、互素/次二进假设不满足，仅 Bézout 互反端点方法可借；
+3. **BC=L2 且能量无节省**：Bettin–Chandee（arXiv:1502.00769，原文明示系数约定为 L2 范数）路线下自然分配 δ 账 n^{1.028} 不 o(n)；数值探针（`numerics/spark_numeric/exp11_l2_energy`）显示我方系数 ℓ² 能量无幂次节省（40/40 块红标、指数 +0.07 vs 所需 −0.07；外层 μ 与内层 μ 耦合≈0 不产生收益）。
+
+结论：**BC 型 LL 路线（含讨论区 66maer 线索、Wright 近平衡窗方法）无自主路；LL = 奇偶墙本体**（μ/λ 双线性相消的 Chowla 精神实例）。b12 冻结题面因此**未证**：四块中 SS/SL/FS 三块已闭，LL 开放。
+
+**配套档案**：`reports/` 下 SPARK_B12_LEAD_20261211（线索-缺口匹配）、LL_AUTONOMOUS_ROUTE（六引理骨架）、B12_LEAD_66maer_20261210（外部线索与信任修正）、WEBQ_ANSWER_20261211（外部咨询存档）、PROMPT_for_web_AI_LL_questions（七问模板）、STEP8_SS_REPORT / STEP8_SLF_REPORT / COORD_STEP8_20261211（工程记录）；数值探针脚本与结果在 `numerics/spark_numeric/exp10_*`、`exp11_*`。
